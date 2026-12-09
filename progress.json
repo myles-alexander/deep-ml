@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:46:28.785Z",
+  "generated_at": "2026-12-09T15:04:00.465Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -320,6 +320,19 @@
       "last_pushed_at": "2026-12-09T13:46:28.067Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:316": {
+      "kind": "problem",
+      "id": "316",
+      "title": "MMLU Log-Probability Scoring",
+      "difficulty": "medium",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/316",
+      "path": "problems/0316-mmlu-log-probability-scoring",
+      "first_solved_at": "2026-12-09T15:03:59.714Z",
+      "last_pushed_at": "2026-12-09T15:03:59.714Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
