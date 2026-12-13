@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:26:22.988Z",
+  "generated_at": "2026-12-13T22:33:34.245Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -359,6 +359,19 @@
       "last_pushed_at": "2026-12-11T22:26:22.238Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:414": {
+      "kind": "problem",
+      "id": "414",
+      "title": "Compute Arithmetic Intensity and Classify Bottleneck",
+      "difficulty": "easy",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/414",
+      "path": "problems/0414-compute-arithmetic-intensity-and-classify-bottleneck",
+      "first_solved_at": "2026-12-13T22:33:33.575Z",
+      "last_pushed_at": "2026-12-13T22:33:33.575Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
